@@ -1,0 +1,153 @@
+{
+  "brand_identity": {
+    "name": "Rutas del Sabor",
+    "tone": "Warm, Gastronomic, Vibrant, Organic, Appetizing",
+    "archetype": "The Spicy Explorer (Organic & Earthy + Vibrant Play)",
+    "description": "A food discovery platform that feels like a well-worn travel journal or a premium food magazine. Not a sterile tech directory."
+  },
+  "typography": {
+    "fonts": {
+      "heading": {
+        "family": "Playfair Display, serif",
+        "weight": "700",
+        "style": "Italic for accents",
+        "usage": "All H1, H2, H3, and Card Titles. Use for emotional connection."
+      },
+      "body": {
+        "family": "DM Sans, sans-serif",
+        "weight": "400, 500, 700",
+        "usage": "Paragraphs, UI labels, Buttons, Data."
+      },
+      "accent": {
+        "family": "Nothing You Could Do, cursive",
+        "usage": "Small handwritten notes, 'Chef's Choice' badges, or pricing highlights."
+      }
+    },
+    "installation": "Import via Google Fonts in index.css: @import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;500;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Nothing+You+Could+Do&display=swap');"
+  },
+  "colors": {
+    "palette": {
+      "background": {
+        "default": "#FDFBF7", 
+        "paper": "#FFFFFF",
+        "subtle": "#F5F2EB"
+      },
+      "primary": {
+        "main": "#E85D04",
+        "hover": "#DC2F02",
+        "foreground": "#FFFFFF",
+        "description": "Spicy Orange / Burnt Sienna. Use for Primary CTAs (Book, Order, Search)."
+      },
+      "secondary": {
+        "main": "#4A5D23",
+        "foreground": "#FFFFFF",
+        "description": "Deep Sage Green. Use for Trust badges, Vegan/Healthy tags, and secondary buttons."
+      },
+      "accent": {
+        "main": "#FFBA08", 
+        "foreground": "#1A1A1A",
+        "description": "Turmeric / Mustard. Use for Stars, Ratings, Discounts, Highlights."
+      },
+      "text": {
+        "primary": "#1A1A1A", 
+        "secondary": "#5C5C5C", 
+        "muted": "#9CA3AF"
+      },
+      "status": {
+        "success": "#386641",
+        "error": "#D00000",
+        "warning": "#FAA307"
+      }
+    },
+    "tailwind_config_extension": {
+      "colors": {
+        "background": "hsl(40, 20%, 98%)",
+        "foreground": "hsl(0, 0%, 10%)",
+        "primary": "hsl(24, 95%, 46%)",
+        "primary-foreground": "hsl(0, 0%, 100%)",
+        "secondary": "hsl(79, 44%, 25%)",
+        "secondary-foreground": "hsl(0, 0%, 100%)",
+        "accent": "hsl(43, 100%, 51%)",
+        "accent-foreground": "hsl(0, 0%, 10%)",
+        "muted": "hsl(40, 20%, 94%)",
+        "muted-foreground": "hsl(0, 0%, 36%)",
+        "card": "hsl(0, 0%, 100%)",
+        "card-foreground": "hsl(0, 0%, 10%)",
+        "border": "hsl(40, 10%, 85%)"
+      }
+    }
+  },
+  "layout_strategy": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "spacing": {
+      "section_gap": "py-24",
+      "component_gap": "gap-8"
+    },
+    "grids": {
+      "bento_listings": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8",
+      "details_page": "grid grid-cols-1 lg:grid-cols-12 gap-12"
+    },
+    "rules": [
+      "No center-aligned text blocks longer than 3 lines.",
+      "Use masonry or bento grids for image galleries. Avoid equal-height rows if possible (use aspect-ratio).",
+      "Forms must be left-aligned with labels above inputs."
+    ]
+  },
+  "ui_components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 shadow-lg hover:shadow-xl transition-all duration-300 rounded-full px-8 py-3 font-medium text-base",
+      "secondary": "bg-white border-2 border-border hover:border-primary text-foreground hover:text-primary transition-all duration-300 rounded-full px-8 py-3 font-medium",
+      "ghost": "text-primary hover:bg-primary/10 rounded-full px-4 py-2"
+    },
+    "cards": {
+      "establishment": "group relative bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 border border-border/50. Image aspect-ratio: 4/3.",
+      "dish": "bg-white rounded-xl shadow-sm border border-border p-4 hover:border-primary/50 transition-colors. Image aspect-ratio: square."
+    },
+    "inputs": {
+      "default": "flex h-12 w-full rounded-xl border border-input bg-background px-3 py-2 text-base ring-offset-background file:border-0 file:bg-transparent file:text-sm file:font-medium placeholder:text-muted-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+    },
+    "navigation": {
+      "navbar": "sticky top-0 z-50 w-full border-b border-border/40 bg-background/80 backdrop-blur-xl supports-[backdrop-filter]:bg-background/60",
+      "footer": "bg-[#1A1A1A] text-white py-20"
+    }
+  },
+  "assets": {
+    "hero_food": [
+      "https://images.unsplash.com/photo-1651744873274-5b1eb5e02586?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHwxfHxkZWxpY2lvdXMlMjBnb3VybWV0JTIwYnVyZ2VyJTIwb24lMjB3b29kZW4lMjB0YWJsZXxlbnwwfHx8fDE3NzI1ODEzMTh8MA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1750943024048-a4c9912b1425?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHw0fHxmcmVzaCUyMHN1c2hpJTIwcGxhdHRlciUyMGFydGlzdGljfGVufDB8fHx8MTc3MjU4MTMxOHww&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1645083031812-d4a06a48b4d4?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzF8MHwxfHNlYXJjaHwyfHxhdXRoZW50aWMlMjB0YWNvcyUyMHN0cmVldCUyMGZvb2QlMjB2aWJyYW50fGVufDB8fHx8MTc3MjU4MTMxOXww&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1769733340965-11a667dd592b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwyfHxpdGFsaWFuJTIwcGFzdGElMjBiYXNpbCUyMHRvbWF0byUyMHNhdWNlfGVufDB8fHx8MTc3MjU4MTMyMHww&ixlib=rb-4.1.0&q=85"
+    ],
+    "restaurants": [
+      "https://images.unsplash.com/photo-1755064375341-8c0670837f9c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1Mjh8MHwxfHNlYXJjaHwzfHxjb3p5JTIwY29mZmVlJTIwc2hvcCUyMGludGVyaW9yJTIwd2FybSUyMGxpZ2h0aW5nfGVufDB8fHx8MTc3MjU2Njc0MXww&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1719204089341-11dec48eae19?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NjZ8MHwxfHNlYXJjaHwxfHxtb2Rlcm4lMjByZXN0YXVyYW50JTIwaW50ZXJpb3IlMjBkaW5pbmd8ZW58MHx8fHwxNzcyNTgxMzIxfDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1744843941276-d2aa6725fdf6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHwxfHxmb29kJTIwdHJ1Y2slMjBmZXN0aXZhbCUyMGNyb3dkfGVufDB8fHx8MTc3MjU4MTMyMXww&ixlib=rb-4.1.0&q=85"
+    ],
+    "lifestyle": [
+      "https://images.unsplash.com/photo-1771837602933-c1cc6293702b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzF8MHwxfHNlYXJjaHwxfHxoYXBweSUyMGZyaWVuZHMlMjBlYXRpbmclMjBkaW5uZXIlMjBwYXJ0eXxlbnwwfHx8fDE3NzI1ODEzMjJ8MA&ixlib=rb-4.1.0&q=85"
+    ],
+    "placeholders": {
+        "dish": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c",
+        "restaurant": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+        "user": "https://images.unsplash.com/photo-1633332755192-727a05c4013d"
+    }
+  },
+  "instructions_to_main_agent": [
+    "IMPORTANT: Connect to the provided API: https://api-react-taller-production.up.railway.app",
+    "Use 'sonner' for all toast notifications (success/error).",
+    "Use 'lucide-react' for all icons. (e.g., <Utensils />, <MapPin />, <Star />).",
+    "Implement 'framer-motion' for page transitions and card hover states.",
+    "Do NOT use standard HTML <table> for listings. Use grid-based cards.",
+    "For the 'Filters' section: Use a horizontal scrollable list of pills/chips instead of a sidebar.",
+    "For Auth: Create a beautiful split-screen login page (Image on left, Form on right).",
+    "Every interactive element MUST have a data-testid attribute.",
+    "Modify tailwind.config.js to include the custom colors defined above."
+  ],
+  "universal_guidelines": [
+    "Avoid generic AI slop: No gradients for the sake of gradients.",
+    "Typography Hierarchy: Font sizes for headings must be significantly larger than body text (e.g., H1 = text-5xl or text-6xl).",
+    "Whitespace: Use double the whitespace you think you need.",
+    "Interactive Feedback: All buttons and cards must have a visible hover state.",
+    "Accessibility: Ensure text contrast meets WCAG AA standards."
+  ]
+}

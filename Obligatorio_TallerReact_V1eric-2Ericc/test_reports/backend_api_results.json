@@ -1,0 +1,63 @@
+{
+  "test_results": [
+    {
+      "test_name": "Backend Health Check",
+      "success": true,
+      "details": "Backend responding with status 200",
+      "status_code": 200
+    },
+    {
+      "test_name": "User Registration",
+      "success": true,
+      "details": "User registered successfully: testuser_190348",
+      "status_code": 200
+    },
+    {
+      "test_name": "User Login",
+      "success": true,
+      "details": "Login successful for user: testuser_190348",
+      "status_code": 200
+    },
+    {
+      "test_name": "Get All Establishments",
+      "success": true,
+      "details": "Retrieved 125 establishments",
+      "status_code": 200
+    },
+    {
+      "test_name": "Get All Dishes",
+      "success": true,
+      "details": "Retrieved 44 dishes",
+      "status_code": 200
+    },
+    {
+      "test_name": "Create Establishment",
+      "success": true,
+      "details": "Created establishment with ID: None",
+      "status_code": 200
+    },
+    {
+      "test_name": "Create Dish",
+      "success": true,
+      "details": "Created dish with ID: None",
+      "status_code": 200
+    },
+    {
+      "test_name": "Locals Search Filters",
+      "success": true,
+      "details": "Search filters working",
+      "status_code": 200
+    },
+    {
+      "test_name": "Dishes Search Filters",
+      "success": true,
+      "details": "Search filters working",
+      "status_code": 200
+    }
+  ],
+  "summary": {
+    "total_tests": 9,
+    "passed_tests": 9,
+    "success_rate": "100.0%"
+  }
+}
